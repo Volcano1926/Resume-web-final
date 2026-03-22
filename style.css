@@ -1,0 +1,112 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Main Heading */
+h1 {
+    margin: 0;
+}
+
+/* Section Headings */
+h2, h3, h4, h5 {
+    color: #2c3e50;
+    margin-top: 30px;
+    border-left: 5px solid #3498db;
+    padding-left: 10px;
+}
+
+/* Paragraph */
+p {
+    max-width: 800px;
+    line-height: 1.6;
+}
+
+/* Image */
+img {
+    display: block;
+    margin: 20px auto;
+    width: 150px;
+    border-radius: 50%;
+    border: 4px solid #3498db;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Table Header */
+th {
+    background-color: #3498db;
+    color: white;
+    padding: 12px;
+}
+
+/* Table Data */
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Row Hover */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Button Link */
+a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+a:hover {
+    background-color: #2c3e50;
+}
+
+/* Lists */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Center Content Slightly */
+h2, h3, h4, h5, p, table, ul, a {
+    margin-left: auto;
+    margin-right: auto;
+}
